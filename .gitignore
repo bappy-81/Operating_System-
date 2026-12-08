@@ -1,0 +1,22 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+a.out
+
+# Microsoft Word temporary lock files
+~$*.docx
+~$*.doc
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+*.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]

@@ -1,0 +1,8 @@
+apple
+orange
+banana
+apple
+orange
+bananaapple
+orange
+banana
